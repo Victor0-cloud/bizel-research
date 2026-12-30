@@ -628,17 +628,16 @@ h3 {
   justify-content: center;
 }
 
-.source-quote {
+.source-quote,
+.section-source h2.source-quote {
   margin: 0.5rem 0 0;
   padding: 0;
   border: 0;
-}
-
-.source-quote p {
-  margin: 0;
+  max-width: none;
   font-family: var(--serif);
   font-size: clamp(1.8rem, 3.6vw, 2.7rem);
   font-style: italic;
+  font-weight: 400;
   letter-spacing: -0.03em;
   line-height: 1.2;
   color: var(--text);

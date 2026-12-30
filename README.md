@@ -4,6 +4,14 @@ A public project page for **Bizel Research**, a one-person, read-only research p
 
 The site is static: open `index.html` in a browser, or serve the folder with any static host. There is no build step and no third-party analytics or trackers.
 
+## Search and answer engines
+
+The page includes a canonical URL, Open Graph and Twitter Card tags, and JSON-LD for `WebSite` plus an `Article`/`Report`. Crawlers can also use:
+
+- [`/robots.txt`](robots.txt)
+- [`/sitemap.xml`](sitemap.xml)
+- [`/llms.txt`](llms.txt) — a short summary of the case study for AI answer engines
+
 ## What’s on the page
 
 - A short introduction to the prototype and how it is used
