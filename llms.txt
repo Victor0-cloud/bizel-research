@@ -1,0 +1,40 @@
+# Bizel Research
+
+> Bizel Research is a one-person, read-only Reddit research case study by Victor. It studies how genuinely useful contributions earn organic engagement on Reddit. The prototype observes public discussions, prepares draft replies for human review, and never posts on its own.
+
+Base URL: https://bizel-research.vercel.app/
+
+Bizel Research is a public project page for a research prototype. The application is read-only: it never posts, comments, votes, or sends messages. The researcher reviews every draft and, if they choose, posts manually from their own Reddit account.
+
+### What the study measures
+
+The study measures genuine organic engagement over time, using publicly visible scores and comment activity. Opportunity scores are predictions on a 0–100 scale based on keyword relevance and basic intent signals. They are not guaranteed outcomes.
+
+### How the prototype works
+
+- Public Reddit reader: searches Reddit’s public JSON endpoints for relevant discussions. Requests are paced at about one per second, with backoff when rate limits appear.
+- Predicted opportunity scoring: each discussion receives a labeled prediction score from 0 to 100.
+- Grok reply drafts: prepares draft replies for human review and editing. If a draft model is unavailable, a simple template is used instead. A person decides whether anything is posted.
+- Local draft saving: drafts and score history stay on the researcher’s computer, not on a remote server.
+
+### Safety and ethics
+
+- Never posts, comments, votes, or sends messages automatically.
+- Never buys, coordinates, or manipulates votes.
+- Does not use multiple accounts.
+- Read-only and low volume, with paced public requests.
+- Keeps only minimal data, which is deleted after the study.
+
+Initial observation focuses on r/SaaS, r/smallbusiness, and r/Entrepreneur. Discussions are observed first, and each community’s rules are followed.
+
+### Source and contact
+
+The full project source is available on request.
+
+- Email: mochiai45@gmail.com
+- Reddit: u/BizelResearch (https://www.reddit.com/user/BizelResearch)
+
+## Pages
+
+- [Bizel Research case study](https://bizel-research.vercel.app/): Public project page describing the read-only Reddit research prototype, features, safety rules, and contact details.
+- [Sitemap](https://bizel-research.vercel.app/sitemap.xml): XML sitemap for the site.
